@@ -4,11 +4,11 @@ RedirectMatch 404 ^/_headers$
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
-  RewriteRule ^index\.html$ - [L]
+  RewriteRule ^__spa-fallback\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteCond %{REQUEST_URI} !\.[a-z0-9]+$ [NC]
-  RewriteRule . /index.html [L]
+  RewriteRule . /__spa-fallback.html [L]
 </IfModule>
 
 <IfModule mod_headers.c>
