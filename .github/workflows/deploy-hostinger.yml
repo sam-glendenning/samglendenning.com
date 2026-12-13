@@ -45,7 +45,7 @@ jobs:
           tar -xzf "hostinger-$HOSTINGER_CLI_VERSION-linux-amd64.tar.gz" hostinger
           echo "$dir" >> "$GITHUB_PATH"
 
-      - name: Deploy dist to Hostinger
+      - name: Deploy build/client to Hostinger
         env:
           HOSTINGER_API_TOKEN: ${{ secrets.HOSTINGER_API_TOKEN }}
-        run: hostinger up ./dist --domain sginfra.shop --type static --source upload --yes --format json
+        run: hostinger up ./build/client --domain sginfra.shop --type static --source upload --yes --format json
