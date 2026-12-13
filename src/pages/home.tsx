@@ -1,4 +1,7 @@
 import { Link } from 'react-router'
+import { pageMeta } from '../meta'
+
+export const meta = () => pageMeta({ path: '/' })
 
 const Home = () => {
     return (

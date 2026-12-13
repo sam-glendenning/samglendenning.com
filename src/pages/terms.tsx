@@ -1,3 +1,7 @@
+import { pageMeta } from '../meta'
+
+export const meta = () => pageMeta({ title: 'Terms and Conditions', path: '/terms' })
+
 const Terms = () => (
     <>
         <h1>Terms and Conditions</h1>
